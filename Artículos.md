@@ -1,0 +1,3 @@
+Título: Intervenciones familiares en la esquizofrenia.Cambios en la sintomatología y el ajuste social.
+Resumen:Fue un experimento realizado en el País Vasco para demostrar que la intervención familiar en el tratamiento de un paciente esquizofrénico puede disminuir las recaídas, dentro de otras cosas como el consumo de alcohol y de drogas.
+Link: https://github.com/UR-INFORM-GRADO-ENF/Drogas-y-esquizofrenia/blob/master/EZQUIZOFRENIA%2BFAMILIA.pdf
